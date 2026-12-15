@@ -1,0 +1,26 @@
+{
+  "name": "marblesend-one-click-apps",
+  "version": "1.0.0",
+  "description": "CapRover one-click app for MarbleSend Community",
+  "scripts": {
+    "formatter": "prettier --check \"./public/**/*.(json|yml)\" \"./scripts/**/*.js\"",
+    "formatter-write": "prettier --write \"./public/**/*.(json|yml)\" \"./scripts/**/*.js\"",
+    "build": "node ./scripts/build_apps.js",
+    "validate_apps": "node ./scripts/validate_apps.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marblesend/one-click-apps.git"
+  },
+  "author": "MarbleSend",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/marblesend/one-click-apps/issues"
+  },
+  "homepage": "https://github.com/marblesend/one-click-apps",
+  "dependencies": {
+    "fs-extra": "^9.0.1",
+    "prettier": "^2.0.5",
+    "yaml": "^1.10.0"
+  }
+}
