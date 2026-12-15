@@ -18,6 +18,7 @@ Documentation: https://marblesend.com/en/docs/
 
 - `public/v5/apps/marblesend.yml`: the template.
 - `public/v5/logos/marblesend.png`: the icon.
+- `site/index.html`: the page shown at the catalog address.
 - `scripts/`, `package.json`, `.github/workflows/`: the validation and build tooling from [caprover/one-click-apps](https://github.com/caprover/one-click-apps) (Apache License 2.0, see `LICENSE`). Pushes to `master` validate, build and publish the catalog with GitHub Pages.
 
 ```bash
